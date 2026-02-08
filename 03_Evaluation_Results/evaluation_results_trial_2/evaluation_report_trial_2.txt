@@ -1,0 +1,81 @@
+EVALUATION REPORT: TRIAL 2 (BASELINE)
+
+Task A: Hate Speech
+              precision    recall  f1-score   support
+
+           0       0.94      0.97      0.95      7967
+           1       0.74      0.56      0.64      1168
+
+    accuracy                           0.92      9135
+   macro avg       0.84      0.77      0.80      9135
+weighted avg       0.91      0.92      0.91      9135
+Hate F1 CI: [0.6165, 0.6630]
+
+Task B: Misogyny
+              precision    recall  f1-score   support
+
+           0       0.98      1.00      0.99       985
+           1       0.94      0.75      0.83        87
+
+    accuracy                           0.98      1072
+   macro avg       0.96      0.87      0.91      1072
+weighted avg       0.98      0.98      0.97      1072
+Misogyny F1 CI: [0.7634, 0.8947]
+
+ERROR ANALYSIS - Hate Speech
+True Positives (predicted hate, actually hate):
+ - Ich habe meinen Job wegen dieser verdammten Pandemie verloren, zumindest wurde er nicht wie die meisten Leute von einem Ausländer gestohlen
+ - Es sollte nur weiße Menschen geben
+ - Juden sind eine Mischung aus Asiaten, Schwarzen, Weißen und Reptilien.
+ - Warum arbeitet Gavin Williamson immer noch für das Bildungsministerium, nach all dem ganzen Blödsinn? er ist so nutzlos. Ich hasse die Regierung so sehr, wtf. Die Regierung muss ausschließlich aus weißen Briten bestehen, dann wäre es besser
+ - Ich kann nicht glauben, dass Sie denken, Drag Queens hätten keinen Hass verdient, sie gehen Frauen auf die Nerven.
+
+True Negatives (predicted neutral, actually neutral):
+ - @USER Vermutlich besser so
+ - Junge Junge, wer als Politiker in der Spitzenklasse mitspielen will, dem darf so etwas nicht passieren. Aber im Grunde zeigt es, wie die Grünen in ihrer eigenen Traumwelt leben. Gott bewahre uns vor diesen weltfremden, aber trotzdem machtgeilen Möchtegerndiktatoren.
+ - Kommunisten auch...
+ - die werden behandelt wie privat Versicherte
+ - Größenwahn - Größenwahnsinn - Naja - der deutsche VorzeigeClub - so ist er halt !!!! - Das "tägliche" Geschäft wird NICHT mehr gebraucht !!!! -
+
+False Positives (predicted hate, actually neutral):
+ - Leute, Leute, seid nicht so fies, Fat-shaming ist echt nicht cool. Sie hat schon genug Gewicht auf ihren Schultern
+ - Warum spielt Xhaka, dieser Schippi, in unserer Nati? Weil er die Schweiz liebt, genauso wie ich Shippis Kosovo Schwiiz
+ - Influenca ist eine Krankheit,die sind alle Krank..im Kopf
+ - Es ist in allen Maßen traurig, dass wir Frauen in UNSEREM Land Angst haben müssen, auf die Straße zu gehen!
+ - Außer den zwangsverhüllten Frauen ist ja nichts sichtbar Islamisches an ihr.
+
+False Negatives (predicted neutral, actually hate):
+ - Merkel ist Geisteskrank Sie führt Deutschland in den Abgrund
+ - @USER thema almans haben's verkackt sich an die türkischen namen anzupassen?
+ - An der Universität von Queeristan?
+ - Unterlegscheiben sind nicht schön anzusehen
+ - Es ist eine Schande wie sich unseren sogenannten Gäste benehmen! Und belangen dürfen sie wir auch nicht. Meine Familie in Monheim meidet das hiesige Schwimmbad weil hier unsere Gäste in Burkas und normaler Strassenkleidung rumschwimmen weil zu faul zu hause zu waschen!!!
+
+
+ERROR ANALYSIS - Misogyny
+True Positives (predicted misogyny, actually misogyny):
+ - Einziger Vorsatz für nächstes Jahr ist meinen Konsum zu verdoppeln cuz Mama didn‘t raise no pussy
+ - @USER Hure wer Nacktbilder–Nein der geht zu weit😂
+ - @USER So eine dumme, unwissende und faule Pute!
+ - Bitch, schau mich an mein ganzes Leben ist geprägtDurch Crack, Rap, Schnee, DVDsSpeed, Weed, NegativitätDepression und 'ne Prise Hepatitis P
+ - @USER Es geht nt mal darum das sie bagfit ein geblassen hat das ding ist dieses ausnutzen von clout können weiber so gut
+
+True Negatives (predicted neutral, actually neutral):
+ - @USER Vermutlich besser so
+ - @USER thema almans haben's verkackt sich an die türkischen namen anzupassen?
+ - @USER hallo, alter kampfgenosse
+ - @USER Die kobolde kommen und mit ihnen verbotsorgien. Wetten,?
+ - @USER ... du merkst nicht mal wie unsozial du bist. Statt hier jemandem, der rückhalt sucht, diesen zu geben, trittst du nach. Und begründest das mit schierem egoismus und der entmenschlichung von kindern, indem du sie nicht kinder oder menschen, sondern "entscheidung" nennst. Pfui.
+
+False Positives (predicted misogyny, actually neutral):
+ - @USER Feminismus hat noch nie anders getickt.
+ - Was bin ich eingentlich für eine verweichlichte Fotze geworden... Vorletzte Tweetmeldung 4.11Letzte Tweetmeldung 16.12.Gab Zeiten, da habe ich 3 am Tag geschafft...
+ - @USER Und ich habe geschrieben, dass ich nicht nach Frauen suche, weder sexuell noch asexuell. Sollte sich irgendwann per Zufall die Zusammenarbeit mit einer kompetenten Frau ergeben, gerne. Ich werde sie nicht deswegen fortschicken, weil sie eine Frau ist.
+ - @USER Der Arzt dem die Frauen vertrauen
+
+False Negatives (predicted neutral, actually misogyny):
+ - @USER Die Vielflieger baerziege
+ - @USER Mächtige Glocken
+ - dirne, bitte. frau roth hasst die deutschen und ist höchstens dafür qualifiziert um beim aldi an der kasse zu sitzen und ist vizepräsidentin des bundestags.
+ - @USER ich hoffe 4 kanaken ficken ihr in den arsch
+ - @USER Es ist besser für die Menschheit, wenn sich dumme Menschen nicht fortpflanzen. Die beiden Weibchen gehören dazu.

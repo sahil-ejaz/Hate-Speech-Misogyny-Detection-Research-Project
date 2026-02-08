@@ -1,0 +1,12 @@
+# Ignore environment and system files
+venv/
+**/venv/
+.DS_Store
+__pycache__/
+
+# Ignore heavy model outputs (over 100MB)
+model_output_albertv2/
+german_hate_model_v1/
+german_hate_model_trial_2/
+final_model/
+tmp_trainer/

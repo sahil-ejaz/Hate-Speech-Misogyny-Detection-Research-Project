@@ -1,0 +1,82 @@
+EVALUATION REPORT: TRIAL 1 (OPTIMIZED)
+
+Task A: Hate Speech
+              precision    recall  f1-score   support
+
+           0       0.94      0.95      0.95      7967
+           1       0.64      0.58      0.61      1168
+
+    accuracy                           0.91      9135
+   macro avg       0.79      0.77      0.78      9135
+weighted avg       0.90      0.91      0.90      9135
+Hate F1 CI: [0.5862, 0.6333]
+
+Task B: Misogyny
+              precision    recall  f1-score   support
+
+           0       0.96      0.98      0.97       985
+           1       0.71      0.57      0.64        87
+
+    accuracy                           0.95      1072
+   macro avg       0.84      0.78      0.80      1072
+weighted avg       0.94      0.95      0.94      1072
+Misogyny F1 CI: [0.5405, 0.7245]
+
+ERROR ANALYSIS - Hate Speech
+True Positives (predicted hate, actually hate):
+ - Ich habe meinen Job wegen dieser verdammten Pandemie verloren, zumindest wurde er nicht wie die meisten Leute von einem Ausländer gestohlen
+ - Es sollte nur weiße Menschen geben
+ - Warum arbeitet Gavin Williamson immer noch für das Bildungsministerium, nach all dem ganzen Blödsinn? er ist so nutzlos. Ich hasse die Regierung so sehr, wtf. Die Regierung muss ausschließlich aus weißen Briten bestehen, dann wäre es besser
+ - Frauen sind gleichwertig wie Männer ahaha was ein Lügenmaul 🤥 🤥 🤥 🤥 🤥 🤥 🤥 🤥 🤥 🤥
+ - Niemand denkt, dass Koreaner ansässig sind. Es sind die Japaner, die ihre Basis haben.
+
+True Negatives (predicted neutral, actually neutral):
+ - @USER Vermutlich besser so
+ - Junge Junge, wer als Politiker in der Spitzenklasse mitspielen will, dem darf so etwas nicht passieren. Aber im Grunde zeigt es, wie die Grünen in ihrer eigenen Traumwelt leben. Gott bewahre uns vor diesen weltfremden, aber trotzdem machtgeilen Möchtegerndiktatoren.
+ - Kommunisten auch...
+ - die werden behandelt wie privat Versicherte
+ - Leute, Leute, seid nicht so fies, Fat-shaming ist echt nicht cool. Sie hat schon genug Gewicht auf ihren Schultern
+
+False Positives (predicted hate, actually neutral):
+ - @USER ... du merkst nicht mal wie unsozial du bist. Statt hier jemandem, der rückhalt sucht, diesen zu geben, trittst du nach. Und begründest das mit schierem egoismus und der entmenschlichung von kindern, indem du sie nicht kinder oder menschen, sondern "entscheidung" nennst. Pfui.
+ - Um allen gerecht zuwerden schlage ich vor das wir nach einer muslimischen Transfrau suchen deren Vorfahren Migrationshintergrund haben und die im Rollstuhl sitzt. Das Amt (Bundeskanzler-Gendersternchen-In) muss viele Bevölkerungsschichten abbilden.
+ - Diese Turisten haben anscheinlich Geld genug um Reisen zu können. Und dann werden diese Turisten noch von Deutschen bezahlt. Hätte Deutschland gar nichts bezahlt, dann würden wirklich nur die Flüchtlinge gekommen...
+ - @USER Hochkultur die nie so entwickelt waren, dass ihnen der Sprung über das Meer gelang.
+ - Migration ist und bleibt weiterhin das größte Problem in Deutschland. No-Go Areas wie Marxloh, Eppinghoven, Vogelheim und Osterfeld gibt es mittlerweile in jeder Stadt und all das nur, weil die CDU hier alle rein gelassen hat und SPD, Grüne und Linke Beifall dazu geklatscht haben. Täglich sterben (körperlich wie seelisch) Deutsche auf Deutschlands Straßen Straßen durch Einwanderer. Traurig das Staat und Medien, das nicht beendet sehen wollen.
+
+False Negatives (predicted neutral, actually hate):
+ - Merkel ist Geisteskrank Sie führt Deutschland in den Abgrund
+ - @USER thema almans haben's verkackt sich an die türkischen namen anzupassen?
+ - An der Universität von Queeristan?
+ - Unterlegscheiben sind nicht schön anzusehen
+ - Juden sind eine Mischung aus Asiaten, Schwarzen, Weißen und Reptilien.
+
+
+ERROR ANALYSIS - Misogyny
+True Positives (predicted misogyny, actually misogyny):
+ - Einziger Vorsatz für nächstes Jahr ist meinen Konsum zu verdoppeln cuz Mama didn‘t raise no pussy
+ - @USER Hure wer Nacktbilder–Nein der geht zu weit😂
+ - @USER So eine dumme, unwissende und faule Pute!
+ - @USER Es geht nt mal darum das sie bagfit ein geblassen hat das ding ist dieses ausnutzen von clout können weiber so gut
+ - @USER Bitch… nicht in dem Ton Fräulein, wie soll so Harmonie aufkommen.
+
+True Negatives (predicted neutral, actually neutral):
+ - @USER Vermutlich besser so
+ - @USER thema almans haben's verkackt sich an die türkischen namen anzupassen?
+ - @USER hallo, alter kampfgenosse
+ - @USER Die kobolde kommen und mit ihnen verbotsorgien. Wetten,?
+ - @USER ... du merkst nicht mal wie unsozial du bist. Statt hier jemandem, der rückhalt sucht, diesen zu geben, trittst du nach. Und begründest das mit schierem egoismus und der entmenschlichung von kindern, indem du sie nicht kinder oder menschen, sondern "entscheidung" nennst. Pfui.
+
+False Positives (predicted misogyny, actually neutral):
+ - will viele enge Sachen anziehen aber geht nicht wegen meiner fat juicy ass pussy
+ - @USER Feminismus hat noch nie anders getickt.
+ - @USER Dumme Youtubevideos: gemacht, Nazis: relativiert, Feminismus: erklärt yep, its ich kotze meine unnötige Meinung…
+ - Heeeey duuu scheiß scheiß Schwuchteltier, scheiß scheiß Schwuchteltier!
+ - @USER olm kann doch nicht halbe pussy leaken
+
+False Negatives (predicted neutral, actually misogyny):
+ - @USER Die Vielflieger baerziege
+ - Bitch, schau mich an mein ganzes Leben ist geprägtDurch Crack, Rap, Schnee, DVDsSpeed, Weed, NegativitätDepression und 'ne Prise Hepatitis P
+ - @USER Die Mutter der Idioten ist immer schwanger.
+ - @USER Mächtige Glocken
+ - dirne, bitte. frau roth hasst die deutschen und ist höchstens dafür qualifiziert um beim aldi an der kasse zu sitzen und ist vizepräsidentin des bundestags.

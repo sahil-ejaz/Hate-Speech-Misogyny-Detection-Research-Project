@@ -1,0 +1,34 @@
+STATISTICAL COMPARISON: TRIAL 1 vs TRIAL 2
+
+--- Results for Misogyny ---
+McNemar's Test Contingency Table:
+col_0  True   False
+row_0              
+True    1014      1
+False     32     25
+McNemar p-value: 0.00000
+>> Significant difference in model performance found!
+
+Mean error Trial 1: 0.0563, Trial 2: 0.0359
+>> Trial 2 has lower average error (better confidence).
+
+Wilcoxon Signed-Rank Test:
+Statistic: 91607.0, p-value: 0.00000
+>> Significant difference in predictive confidence/errors.
+
+--- Results for Hate ---
+McNemar's Test Contingency Table:
+col_0  True   False
+row_0              
+True    8131    138
+False    261    605
+McNemar p-value: 0.00000
+>> Significant difference in model performance found!
+
+Mean error Trial 1: 0.1143, Trial 2: 0.1218
+>> Trial 1 has lower average error (better confidence).
+
+Wilcoxon Signed-Rank Test:
+Statistic: 9974766.0, p-value: 0.00000
+>> Significant difference in predictive confidence/errors.
+
