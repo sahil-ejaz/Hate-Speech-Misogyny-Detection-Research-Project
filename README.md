@@ -6,6 +6,8 @@
 
 This research project presents a comprehensive replication and contextual adaptation of the HEARTS framework for hate speech and misogyny detection in the German digital landscape. The project addresses the critical need for automated content moderation under Germany's Network Enforcement Act (NetzDG) through a Multi-Task Learning (MTL) architecture that simultaneously detects hate speech and misogyny while adhering to Green AI principles.
 
+> ** Important:** **The detailed analysis with all exact results, methodology and comprehensive findings is available in the Jupyter notebook [`Detailed_Analysis_Hate_Speech_Misoygny_Detection.ipynb`](02_Context_Adaption_Germany/Detailed_Analysis_Hate_Speech_Misoygny_Detection.ipynb).**
+
 ### Key Contributions
 
 - **Baseline Replication**: Successful replication of the HEARTS framework for stereotype detection using the Expanded Multi-Grain Stereotype Dataset (EMGSD)
